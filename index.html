@@ -1,775 +1,564 @@
-<!DOCTYPE html>
-<html lang="th">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>ขอเชิญเข้าร่วมกิจกรรมปีใหม่ หมู่บ้านสีวลี ศรีนครินทร์-ร่มเกล้า</title>
-  <meta name="description" content="ลงทะเบียนเข้าร่วมกิจกรรมปีใหม่ หมู่บ้านสีวลี ศรีนครินทร์-ร่มเกล้า วันเสาร์ ที่ 12 ธันวาคม เวลา 16.00 - 21.00 น." />
+<!doctype html>
+<html lang="th"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#0B2616"><title>Siwalee Christmas and New year Party 2027 | หมู่บ้านสีวลี</title><meta name="description" content="งานคริสต์มาสและปีใหม่ หมู่บ้านสีวลี 2027 วันเสาร์ที่ 12 ธันวาคม 2569 เวลา 16.00–21.00 น. ตรวจสอบผู้เข้าร่วม กำหนดการ และรายการสนับสนุน"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --forest:#0B2616;
+  --darkred:#831113;
+  --charcoal:#1A241E;
+  --gold:#E2BC7B;
+  --gold-deep:#B88E4A;
+  --beige:#F9FCFA;
+  --beige-card:#F4EFE6;
+  --radius:20px
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+[hidden]{display:none!important}
+body{
+  margin:0;
+  font:400 16px/1.65 Prompt,system-ui,sans-serif;
+  background-color:var(--beige);
+  background-image:
+    radial-gradient(circle at 15% 20%, rgba(226,188,123,.14) 0 2px, transparent 2px),
+    radial-gradient(circle at 85% 35%, rgba(131,17,19,.08) 0 2px, transparent 2px),
+    radial-gradient(circle at 50% 70%, rgba(11,38,22,.07) 0 2px, transparent 2px);
+  background-size:120px 120px;
+  color:var(--charcoal);
+  overflow-x:hidden
+}
+button,input{font:inherit}
+button{cursor:pointer}
+button:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.container{width:min(100% - 32px,960px);margin:auto}
+section{padding:40px 0;scroll-margin-top:18px}
 
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+/* Section Title with Festive Wreath/Star Accents */
+.section-title{
+  text-align:center;
+  color:var(--darkred);
+  font-size:clamp(1.45rem,4vw,1.95rem);
+  font-weight:700;
+  margin:0 0 26px;
+  letter-spacing:.01em
+}
+.section-title:after{
+  content:"✦ ❖ ✦";
+  display:block;
+  font-size:.85rem;
+  letter-spacing:8px;
+  color:var(--gold-deep);
+  margin:6px auto 0
+}
 
-  <style>
-    /* ============================================================
-       Color palette (strict)
-       Emerald Green   #154230  - Hero / primary background
-       Deep Burgundy   #5D1E21  - Accent / card borders / secondary
-       Charcoal Black  #101111  - Primary text / footer
-       Antique Gold    #A6824A  - Highlights / icons / CTA
-       Soft Cream      #E6E2DA  - Page background / card surfaces
-       ============================================================ */
-    :root {
-      --emerald: #154230;
-      --burgundy: #5D1E21;
-      --charcoal: #101111;
-      --gold: #A6824A;
-      --cream: #E6E2DA;
-      --radius: 18px;
-    }
+/* Countdown Banner - Days Only */
+.countdown{
+  background:var(--darkred);
+  color:var(--beige);
+  text-align:center;
+  padding:16px 10px;
+  border-bottom:4px solid var(--gold)
+}
+.countdown h2{
+  font-size:clamp(.95rem,3.8vw,1.25rem);
+  margin:0 0 12px;
+  font-weight:600;
+  color:var(--beige)
+}
+.clock{display:flex;justify-content:center;gap:8px}
+.unit{
+  min-width:120px;
+  padding:10px 24px;
+  background:var(--forest);
+  border:1.5px solid var(--gold);
+  border-radius:16px;
+  box-shadow:0 4px 10px rgba(11,38,22,.25)
+}
+.unit strong{
+  display:block;
+  font-size:clamp(1.85rem,7vw,2.65rem);
+  font-variant-numeric:tabular-nums;
+  line-height:1.15;
+  color:var(--gold)
+}
+.unit span{font-size:.88rem;color:var(--beige);font-weight:500}
 
-    *, *::before, *::after { box-sizing: border-box; }
+/* Hero Section - Matching Siwalee Wreath & Warm Beige-Gold-Forest Vibe */
+.hero{
+  position:relative;
+  overflow:hidden;
+  text-align:center;
+  background:linear-gradient(180deg, #F5EFE4 0%, var(--beige) 100%);
+  color:var(--charcoal);
+  padding:42px 0 36px;
+  border-bottom:5px solid var(--gold)
+}
+.sparkle-bg{position:absolute;inset:0;width:100%;height:100%;opacity:.75;pointer-events:none}
+.hero .container{position:relative}
+.wreath-badge{
+  display:inline-flex;
+  align-items:center;
+  gap:8px;
+  background:var(--forest);
+  color:var(--gold);
+  border:1.5px solid var(--gold);
+  border-radius:99px;
+  padding:4px 16px;
+  font-size:.82rem;
+  font-weight:600;
+  letter-spacing:.06em;
+  box-shadow:0 4px 12px rgba(11,38,22,.15)
+}
+.hero h1{
+  font-size:clamp(1.75rem,6vw,2.75rem);
+  line-height:1.25;
+  margin:14px 0 8px;
+  color:var(--darkred);
+  font-weight:700
+}
+.hero .en-sub{
+  color:var(--forest);
+  font-weight:700;
+  font-size:clamp(1rem,3vw,1.25rem);
+  letter-spacing:.04em;
+  margin:4px 0
+}
+.hero .meta-line{
+  color:var(--charcoal);
+  font-weight:500;
+  margin:4px 0;
+  font-size:.98rem
+}
+.divider{display:block;width:min(360px,88%);height:44px;margin:14px auto 0}
 
-    html { scroll-behavior: smooth; }
+/* Navigation Pills */
+.nav{display:flex;justify-content:center;gap:8px;flex-wrap:wrap;margin-top:20px}
+.nav a{
+  color:var(--forest);
+  background:var(--beige);
+  text-decoration:none;
+  border:1.5px solid var(--gold-deep);
+  padding:7px 14px;
+  border-radius:99px;
+  font-size:.85rem;
+  font-weight:600;
+  transition:all .2s ease
+}
+.nav a:hover{
+  background:var(--darkred);
+  border-color:var(--darkred);
+  color:var(--beige)
+}
 
-    body {
-      margin: 0;
-      font-family: 'Prompt', 'Kanit', system-ui, -apple-system, 'Segoe UI', sans-serif;
-      background: var(--cream);
-      color: var(--charcoal);
-      line-height: 1.65;
-      -webkit-text-size-adjust: 100%;
-    }
+/* Cards & Metrics */
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.card{
+  border:2px solid var(--gold);
+  background:var(--beige-card);
+  border-radius:var(--radius);
+  padding:18px;
+  box-shadow:0 6px 16px rgba(11,38,22,.08);
+  min-width:0
+}
+.metric{text-align:center;position:relative}
+.metric strong{font-size:clamp(1.45rem,5vw,2.05rem);color:var(--darkred);display:block}
+.metric span{font-size:.87rem;color:var(--forest);font-weight:500}
+.subtle{color:var(--darkred);font-size:.9rem}
+.center{text-align:center}
 
-    .container {
-      width: 100%;
-      max-width: 880px;
-      margin: 0 auto;
-      padding: 0 18px;
-    }
+/* Coupon Highlight Box */
+.coupon{
+  background:var(--forest);
+  color:var(--beige);
+  border:3px solid var(--gold);
+  border-radius:var(--radius);
+  padding:26px;
+  box-shadow:0 10px 24px rgba(11,38,22,.16)
+}
+.coupon h2{color:var(--gold);margin:0 0 10px}
+.coupon p{margin:8px 0}
+.coupon strong{color:var(--gold)}
 
-    /* ---------------- HERO ---------------- */
-    .hero {
-      position: relative;
-      background: var(--emerald);
-      color: var(--cream);
-      text-align: center;
-      padding: 56px 0 48px;
-      overflow: hidden;
-      border-bottom: 6px solid var(--gold);
-    }
-    .hero .sparkle-bg {
-      position: absolute;
-      inset: 0;
-      pointer-events: none;
-      opacity: .5;
-    }
-    .hero .container { position: relative; z-index: 1; }
+/* Search & Controls */
+.searchbar{display:flex;gap:10px;flex-wrap:wrap}
+.searchbar input{
+  flex:1 1 210px;
+  min-width:0;
+  border:2px solid var(--gold-deep);
+  border-radius:14px;
+  padding:12px 14px;
+  background:#FFFFFF
+}
+.btn{
+  border:2px solid var(--gold-deep);
+  background:var(--gold);
+  color:var(--forest);
+  padding:10px 20px;
+  border-radius:99px;
+  font-weight:700;
+  min-height:44px;
+  transition:all .2s ease
+}
+.btn:hover{
+  background:var(--darkred);
+  border-color:var(--darkred);
+  color:var(--beige)
+}
+.btn.small{font-size:.86rem;padding:7px 14px}
+.result-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,235px),1fr));gap:12px;margin-top:16px}
+.house-card{padding:16px;border-color:var(--gold-deep);background:#FFFFFF}
+.house-card h3{margin:0 0 5px;color:var(--darkred)}
+.house-card p{margin:4px 0;font-size:.92rem}
+.house-card button{margin-top:8px}
+.controls{display:flex;align-items:center;gap:12px;flex-wrap:wrap;justify-content:space-between;margin-bottom:12px}
+.controls select{
+  border:1.5px solid var(--gold-deep);
+  border-radius:12px;
+  background:#FFFFFF;
+  padding:10px 12px;
+  font:inherit;
+  max-width:100%;
+  color:var(--forest);
+  font-weight:500
+}
+.empty{
+  padding:15px;
+  border-left:4px solid var(--darkred);
+  background:rgba(226,188,123,.25);
+  border-radius:10px;
+  color:var(--forest)
+}
 
-    .hero .tag {
-      display: inline-block;
-      color: var(--gold);
-      border: 1.5px solid var(--gold);
-      border-radius: 999px;
-      padding: 2px 16px;
-      font-size: .85rem;
-      letter-spacing: .08em;
-      margin-bottom: 16px;
-    }
+/* Infographic-Style Timeline (Matching Agenda Poster) */
+.agenda-wrap{
+  background:linear-gradient(180deg, #F5EFE4 0%, #EFE6D5 100%);
+  border-top:4px solid var(--gold);
+  border-bottom:4px solid var(--gold)
+}
+.timeline{
+  max-width:680px;
+  margin:0 auto 24px;
+  position:relative;
+  padding:8px 0
+}
+.timeline:before{
+  content:"";
+  position:absolute;
+  left:34px;
+  top:18px;
+  bottom:18px;
+  width:3px;
+  background:repeating-linear-gradient(to bottom, var(--forest) 0 8px, transparent 8px 14px)
+}
+.timeline article{
+  position:relative;
+  display:flex;
+  align-items:center;
+  gap:16px;
+  margin:0 0 16px;
+  padding:14px 18px;
+  background:#FFFFFF;
+  border:2px solid var(--gold);
+  border-radius:18px;
+  box-shadow:0 5px 14px rgba(11,38,22,.08);
+  transition:transform .18s ease
+}
+.timeline article:hover{transform:translateY(-2px)}
+.agenda-icon{
+  flex:none;
+  width:52px;
+  height:52px;
+  border-radius:50%;
+  background:var(--beige-card);
+  border:2px solid var(--darkred);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  font-size:1.55rem;
+  position:relative;
+  z-index:1;
+  box-shadow:0 3px 8px rgba(131,17,19,.15)
+}
+.timeline article:nth-child(even) .agenda-icon{
+  background:var(--forest);
+  border-color:var(--gold)
+}
+.agenda-text{
+  display:flex;
+  flex-wrap:wrap;
+  align-items:baseline;
+  gap:8px;
+  font-size:1.05rem;
+  font-weight:600;
+  color:var(--charcoal)
+}
+.timeline time{
+  font-weight:700;
+  color:var(--beige);
+  background:var(--darkred);
+  padding:2px 11px;
+  border-radius:99px;
+  font-size:.92rem;
+  letter-spacing:.02em
+}
 
-    .hero h1 {
-      margin: 0 0 10px;
-      font-size: clamp(1.7rem, 6.4vw, 2.9rem);
-      font-weight: 600;
-      line-height: 1.3;
-      color: var(--cream);
-    }
+/* Festive Highlights Strip (Matching Poster Footer Activities) */
+.highlights-strip{
+  max-width:680px;
+  margin:22px auto 24px;
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(130px,1fr));
+  gap:10px
+}
+.highlight-pill{
+  background:var(--forest);
+  color:var(--beige);
+  border:1.5px solid var(--gold);
+  border-radius:14px;
+  padding:10px 8px;
+  text-align:center;
+  font-size:.82rem;
+  font-weight:500
+}
+.highlight-pill span{
+  display:block;
+  font-size:1.35rem;
+  margin-bottom:2px
+}
 
-    .hero .subheader {
-      margin: 0;
-      font-size: clamp(1.05rem, 4vw, 1.45rem);
-      font-weight: 400;
-      color: var(--gold);
-    }
+/* Support Section */
+.support{
+  background:var(--forest);
+  color:var(--beige);
+  border-top:5px solid var(--gold)
+}
+.support .section-title{color:var(--gold)}
+.support .section-title:after{color:var(--beige)}
+.food-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:10px;list-style:none;padding:0}
+.food-list li button{
+  width:100%;
+  height:100%;
+  text-align:left;
+  border:2px solid var(--gold);
+  border-radius:14px;
+  padding:14px 16px;
+  background:var(--beige);
+  color:var(--charcoal);
+  font-weight:500;
+  transition:all .18s ease
+}
+.food-list li button:hover{
+  border-color:var(--darkred);
+  background:#FFF9EE;
+  transform:translateY(-1px)
+}
 
-    .divider {
-      display: block;
-      margin: 24px auto 0;
-      width: min(340px, 80%);
-      height: auto;
-    }
+/* Money Section */
+.money{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:20px;
+  flex-wrap:wrap;
+  text-align:center;
+  background:#FFFFFF;
+  border:2.5px solid var(--gold);
+  max-width:560px;
+  margin:auto
+}
+.money svg{width:92px;height:92px}
+.money strong{font-size:clamp(2rem,8vw,3rem);color:var(--darkred)}
 
-    /* ---------------- SECTIONS ---------------- */
-    section { padding: 44px 0; }
+/* Footer */
+footer{
+  background:var(--forest);
+  color:var(--beige);
+  text-align:center;
+  padding:28px 12px;
+  border-top:5px solid var(--gold)
+}
+footer p{margin:4px}
+footer .gold{color:var(--gold);font-weight:600;letter-spacing:.05em}
 
-    .section-title {
-      margin: 0 0 6px;
-      text-align: center;
-      font-size: clamp(1.35rem, 5vw, 1.8rem);
-      font-weight: 600;
-      color: var(--burgundy);
-    }
-    .section-title::after {
-      content: "";
-      display: block;
-      width: 64px;
-      height: 3px;
-      background: var(--gold);
-      border-radius: 3px;
-      margin: 10px auto 0;
-    }
+/* Modal */
+.modal{position:fixed;inset:0;z-index:1000;display:none;align-items:center;justify-content:center;padding:16px;background:rgba(11,38,22,.82)}
+.modal.open{display:flex}
+.dialog{
+  background:var(--beige);
+  border:3px solid var(--gold);
+  border-radius:20px;
+  max-width:650px;
+  width:100%;
+  max-height:min(88dvh,900px);
+  overflow:auto;
+  padding:20px;
+  box-shadow:0 20px 60px rgba(0,0,0,.45)
+}
+.dialog-head{display:flex;justify-content:space-between;align-items:start;gap:12px}
+.dialog h2{margin:0 0 14px;color:var(--darkred);font-size:1.25rem}
+.close{
+  border:1.5px solid var(--darkred);
+  border-radius:50%;
+  width:42px;
+  height:42px;
+  flex:none;
+  background:#FFFFFF;
+  color:var(--darkred);
+  font-size:1.5rem
+}
+.dialog img{max-width:100%;height:auto;display:block;border-radius:12px}
+.detail-list{margin:0}
+.detail-list dt{font-weight:600;color:var(--darkred);margin-top:10px}
+.detail-list dd{margin:0;overflow-wrap:anywhere}
 
-    .intro {
-      text-align: center;
-      margin: 14px auto 24px;
-      max-width: 560px;
-      font-size: 1.05rem;
-    }
+@media(min-width:700px){
+  .grid{grid-template-columns:repeat(5,minmax(0,1fr))}
+  .hero{padding:52px 0 42px}
+}
+@media(prefers-reduced-motion:reduce){
+  *,*:before,*:after{scroll-behavior:auto!important;animation:none!important;transition:none!important}
+}
+</style></head><body>
+<div class="countdown" aria-live="off"><h2 id="clockTitle">🎄 นับถอยหลังสู่งาน Siwalee Christmas and New year Party 2027</h2><div id="clock" class="clock" role="timer" aria-label="เวลานับถอยหลัง"><div class="unit"><strong id="days">0</strong><span>วัน</span></div></div></div>
 
-    /* ---------------- FORM ---------------- */
-    .card {
-      background: var(--cream);
-      border: 2px solid var(--burgundy);
-      border-radius: var(--radius);
-      box-shadow: 0 8px 22px rgba(16, 17, 17, .14), inset 0 0 0 4px rgba(255, 255, 255, .35);
-    }
-
-    form.card { padding: 26px 20px; }
-
-    .field { margin-bottom: 20px; }
-
-    .field > label,
-    .field > .label,
-    legend.label {
-      display: block;
-      font-weight: 500;
-      margin-bottom: 6px;
-      color: var(--charcoal);
-      padding: 0;
-    }
-    .req { color: var(--burgundy); margin-left: 2px; }
-
-    fieldset { border: 0; padding: 0; margin: 0 0 20px; min-width: 0; }
-
-    input[type="text"],
-    input[type="number"],
-    textarea {
-      width: 100%;
-      font-family: inherit;
-      font-size: 1rem;
-      color: var(--charcoal);
-      background: rgba(255, 255, 255, .6);
-      border: 1.5px solid var(--burgundy);
-      border-radius: 12px;
-      padding: 11px 14px;
-      transition: border-color .15s, box-shadow .15s, background .15s;
-    }
-    textarea { min-height: 96px; resize: vertical; }
-
-    input:focus, textarea:focus {
-      outline: none;
-      border-color: var(--gold);
-      box-shadow: 0 0 0 3px rgba(166, 130, 74, .45);
-      background: rgba(255, 255, 255, .85);
-    }
-
-    .row { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
-    .row .sub { font-size: .92rem; font-weight: 500; margin-bottom: 4px; display: block; }
-
-    .hint { font-size: .85rem; margin-top: 6px; color: var(--burgundy); }
-
-    /* radio toggles */
-    .toggle-group { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
-    .toggle { position: relative; }
-    .toggle input {
-      position: absolute; inset: 0; width: 100%; height: 100%;
-      opacity: 0; cursor: pointer; margin: 0;
-    }
-    .toggle span {
-      display: flex; align-items: center; justify-content: center; gap: 8px;
-      text-align: center;
-      padding: 11px 10px;
-      border: 1.5px solid var(--burgundy);
-      border-radius: 12px;
-      background: rgba(255, 255, 255, .6);
-      font-weight: 500;
-      transition: all .15s;
-    }
-    .toggle input:checked + span {
-      background: var(--burgundy);
-      color: var(--cream);
-      box-shadow: inset 0 0 0 2px var(--gold);
-    }
-    .toggle input:focus-visible + span { box-shadow: 0 0 0 3px rgba(166, 130, 74, .6); }
-    .toggle:hover span { border-color: var(--gold); }
-
-    /* conditional gift field */
-    #giftCountWrap {
-      display: none;
-      margin-top: 14px;
-      padding: 14px;
-      border: 1.5px dashed var(--gold);
-      border-radius: 12px;
-      animation: reveal .25s ease;
-    }
-    #giftCountWrap.show { display: block; }
-    @keyframes reveal { from { opacity: 0; transform: translateY(-6px); } to { opacity: 1; transform: none; } }
-
-    /* buttons */
-    .btn {
-      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
-      width: 100%;
-      font-family: inherit; font-size: 1.1rem; font-weight: 600;
-      color: var(--charcoal);
-      background: var(--gold);
-      border: 2px solid var(--gold);
-      border-radius: 999px;
-      padding: 13px 24px;
-      cursor: pointer;
-      transition: background .15s, color .15s, transform .1s, border-color .15s;
-    }
-    .btn:hover:not(:disabled) { background: var(--burgundy); border-color: var(--burgundy); color: var(--cream); }
-    .btn:active:not(:disabled) { transform: scale(.98); }
-    .btn:focus-visible { outline: 3px solid var(--emerald); outline-offset: 3px; }
-    .btn:disabled { opacity: .55; cursor: not-allowed; }
-
-    /* status message */
-    .form-status {
-      display: none;
-      margin-top: 16px;
-      padding: 12px 14px;
-      border-radius: 12px;
-      border: 1.5px solid var(--burgundy);
-      font-weight: 500;
-      text-align: center;
-    }
-    .form-status.show { display: block; }
-    .form-status.info { background: rgba(166, 130, 74, .22); }
-    .form-status.success { background: var(--emerald); color: var(--cream); border-color: var(--gold); }
-    .form-status.error { background: var(--burgundy); color: var(--cream); }
-    .form-status pre {
-      text-align: left; white-space: pre-wrap; word-break: break-word;
-      font-size: .8rem; margin: 10px 0 0; padding: 10px;
-      background: rgba(16, 17, 17, .35); border-radius: 8px; color: var(--cream);
-      font-family: ui-monospace, Consolas, monospace; font-weight: 400;
-    }
-
-    /* ---------------- STATUS ---------------- */
-    .status-section {
-      background: var(--emerald);
-      border-top: 6px solid var(--gold);
-    }
-    .status-section .section-title { color: var(--cream); }
-    .status-section .updated {
-      text-align: center; color: var(--gold); margin: 12px 0 28px; font-size: .95rem;
-    }
-
-    .status-grid {
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 16px;
-    }
-
-    .status-card {
-      background: var(--cream);
-      border: 2px solid var(--gold);
-      border-radius: var(--radius);
-      padding: 18px 16px;
-      display: flex;
-      align-items: center;
-      gap: 16px;
-      box-shadow: 0 6px 16px rgba(16, 17, 17, .3), inset 0 0 0 4px rgba(93, 30, 33, .08);
-      position: relative;
-      overflow: hidden;
-    }
-    .status-card::before {
-      content: "";
-      position: absolute; left: 0; top: 0; bottom: 0; width: 6px;
-      background: var(--burgundy);
-    }
-    .status-card .pic {
-      flex: 0 0 82px; width: 82px; height: 82px;
-      border-radius: 50%;
-      background: rgba(166, 130, 74, .2);
-      border: 2px solid var(--burgundy);
-      display: grid; place-items: center;
-      margin-left: 6px;
-    }
-    .status-card .pic svg { width: 62px; height: 62px; }
-    .status-card h3 { margin: 0 0 2px; font-size: 1.15rem; color: var(--burgundy); font-weight: 600; }
-    .status-card .value { margin: 0; font-size: 1.05rem; font-weight: 500; color: var(--charcoal); }
-
-    /* ---------------- FOOTER ---------------- */
-    footer {
-      background: var(--charcoal);
-      color: var(--cream);
-      text-align: center;
-      padding: 28px 0;
-      border-top: 4px solid var(--gold);
-    }
-    footer p { margin: 4px 0; }
-    footer .gold { color: var(--gold); font-weight: 500; }
-    footer small { opacity: .75; }
-
-    /* ---------------- LARGER SCREENS ---------------- */
-    @media (min-width: 560px) {
-      form.card { padding: 34px 36px; }
-      .status-grid { grid-template-columns: repeat(2, 1fr); }
-    }
-    @media (min-width: 820px) {
-      .status-grid { grid-template-columns: repeat(3, 1fr); }
-      .status-card { flex-direction: column; text-align: center; padding: 22px 14px 20px 20px; }
-      .status-card .pic { margin-left: 0; }
-    }
-    @media (prefers-reduced-motion: reduce) {
-      * { animation: none !important; transition: none !important; }
-      html { scroll-behavior: auto; }
-    }
-  </style>
-</head>
-
-<body>
-
-  <!-- ====================== A. HERO ====================== -->
-  <header class="hero">
-    <!-- decorative sparkles -->
-    <svg class="sparkle-bg" viewBox="0 0 800 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
-      <g fill="#A6824A">
-        <path d="M60 50 l4 12 12 4 -12 4 -4 12 -4 -12 -12 -4 12 -4z" />
-        <path d="M720 70 l5 14 14 5 -14 5 -5 14 -5 -14 -14 -5 14 -5z" />
-        <path d="M150 230 l3 9 9 3 -9 3 -3 9 -3 -9 -9 -3 9 -3z" />
-        <path d="M650 220 l4 11 11 4 -11 4 -4 11 -4 -11 -11 -4 11 -4z" />
-        <path d="M400 20 l3 8 8 3 -8 3 -3 8 -3 -8 -8 -3 8 -3z" />
-        <circle cx="260" cy="60" r="3" />
-        <circle cx="560" cy="40" r="2.5" />
-        <circle cx="90" cy="150" r="2.5" />
-        <circle cx="740" cy="170" r="3" />
-        <circle cx="330" cy="260" r="2" />
-        <circle cx="520" cy="270" r="2.5" />
-      </g>
+<header class="hero">
+  <svg class="sparkle-bg" viewBox="0 0 800 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+    <g fill="#E2BC7B">
+      <path d="M70 55 l4 12 12 4 -12 4 -4 12 -4 -12 -12 -4 12 -4zM710 65 l5 14 14 5 -14 5 -5 14 -5 -14 -14 -5 14 -5zM140 230 l3 9 9 3 -9 3 -3 9 -3 -9 -9 -3 9 -3zM660 220 l4 11 11 4 -11 4 -4 11 -4 -11 -11 -4 11 -4z"/>
+      <circle cx="250" cy="52" r="3.5"/><circle cx="560" cy="44" r="3"/><circle cx="95" cy="150" r="3"/><circle cx="735" cy="170" r="3.5"/>
+    </g>
+    <g fill="#831113" opacity="0.65">
+      <circle cx="190" cy="85" r="3"/><circle cx="615" cy="95" r="3"/><circle cx="215" cy="215" r="2.5"/><circle cx="595" cy="205" r="2.5"/>
+    </g>
+    <g stroke="#0B2616" stroke-width="1.5" opacity="0.28">
+      <path d="M120 95 v16 M112 103 h16 M115 98 l10 10 M125 98 l-10 10"/>
+      <path d="M680 125 v16 M672 133 h16 M675 128 l10 10 M685 128 l-10 10"/>
+    </g>
+  </svg>
+  <div class="container">
+    <span class="wreath-badge">🌿 Ho, ho, ho The party is coming soon! 🍒</span>
+    <h1>งานคริสต์มาสและปีใหม่ หมู่บ้านสีวลี 2027</h1>
+    <p class="en-sub">SIWALEE CHRISTMAS &amp; NEW YEAR PARTY 2027</p>
+    <p class="meta-line">หมู่บ้านสีวลี ศรีนครินทร์-ร่มเกล้า</p>
+    <p class="meta-line">วันเสาร์ที่ 12 ธันวาคม 2569 เวลา 16.00–21.00 น.</p>
+    <svg class="divider" viewBox="0 0 360 44" aria-hidden="true">
+      <g stroke="#B88E4A" stroke-width="2"><path d="M12 22H125M235 22H348"/></g>
+      <path d="M164 22c-6-8-16-8-20 0 4 8 14 8 20 0z" fill="#0B2616"/>
+      <path d="M196 22c6-8 16-8 20 0-4 8-14 8-20 0z" fill="#0B2616"/>
+      <circle cx="180" cy="22" r="5" fill="#831113"/>
+      <circle cx="173" cy="17" r="3.5" fill="#831113"/>
+      <circle cx="187" cy="17" r="3.5" fill="#831113"/>
     </svg>
+    <nav class="nav" aria-label="เมนูหลัก">
+      <a href="#summary">ผู้เข้าร่วม</a>
+      <a href="#search">ค้นหาบ้านเลขที่</a>
+      <a href="#coupon">คูปอง</a>
+      <a href="#agenda">กำหนดการ</a>
+      <a href="#food">อาหาร</a>
+      <a href="#money">เงินสนับสนุน</a>
+    </nav>
+  </div>
+</header>
 
-    <div class="container">
-      <span class="tag">HAPPY NEW YEAR</span>
-      <h1>ขอเชิญเข้าร่วมกิจกรรมปีใหม่ หมู่บ้านสีวลี ศรีนครินทร์-ร่มเกล้า</h1>
-      <p class="subheader">วันเสาร์ ที่ 12 ธันวาคม เวลา 16.00 - 21.00 น.</p>
+<main>
+<section id="summary"><div class="container"><h2 class="section-title">สรุปผู้เข้าร่วมงาน</h2><div id="loadStatus" class="empty" role="status" aria-live="polite">กำลังโหลดข้อมูลผู้ลงทะเบียน…</div><div id="summaryGrid" class="grid" hidden><div class="card metric"><strong id="houses">–</strong><span>บ้านลงทะเบียน</span></div><div class="card metric"><strong id="people">–</strong><span>ผู้เข้าร่วมทั้งหมด</span></div><div class="card metric"><strong id="adultChild">–</strong><span>ผู้ใหญ่ / เด็ก</span></div><div class="card metric"><strong id="giftHouses">–</strong><span>บ้านแลกของขวัญ</span></div><div class="card metric"><strong id="gifts">–</strong><span>ของขวัญรวม (ชิ้น)</span></div></div><p class="subtle center" id="dataMeta"></p></div></section>
 
-      <!-- festive gold divider -->
-      <svg class="divider" viewBox="0 0 340 40" role="img" aria-label="เส้นตกแต่งปีใหม่">
-        <g stroke="#A6824A" stroke-width="2" stroke-linecap="round" fill="none">
-          <line x1="8" y1="20" x2="120" y2="20" />
-          <line x1="220" y1="20" x2="332" y2="20" />
-          <line x1="40" y1="26" x2="110" y2="26" opacity=".6" />
-          <line x1="230" y1="26" x2="300" y2="26" opacity=".6" />
-        </g>
-        <!-- center star -->
-        <path fill="#A6824A" d="M170 4 l5.5 12.5 13.5 1.3 -10.2 9 3.1 13.2 -11.9 -7 -11.9 7 3.1 -13.2 -10.2 -9 13.5 -1.3z" />
-        <!-- side diamonds -->
-        <path fill="#A6824A" d="M134 20 l6 -6 6 6 -6 6z" />
-        <path fill="#A6824A" d="M194 20 l6 -6 6 6 -6 6z" />
-        <circle cx="8" cy="20" r="3" fill="#A6824A" />
-        <circle cx="332" cy="20" r="3" fill="#A6824A" />
-      </svg>
+<section id="coupon"><div class="container"><div class="coupon"><h2>🎟️ สิทธิพิเศษสำหรับผู้ที่ลงทะเบียนเข้าร่วมงาน</h2><p>ผู้ที่<strong>ลงทะเบียน</strong>เรียบร้อยแล้วจะ<strong>ได้รับคูปอง</strong>สำหรับใช้ภายในงาน ครอบคลุมอาหารที่ผู้จัดงานจัดเตรียมและกิจกรรมเกม</p><p>หมายเหตุ: คูปองอาหารไม่รวมอาหารและขนมที่สมาชิกหมู่บ้านนำมาร่วมสนับสนุน</p></div></div></section>
+
+<section id="search"><div class="container"><h2 class="section-title">ค้นหาบ้านเลขที่</h2><form id="searchForm" class="searchbar" role="search"><input id="query" type="search" aria-label="ค้นหาบ้านเลขที่" placeholder="เช่น 456/123 หรือ 123" autocomplete="off"><button class="btn" type="submit">ค้นหา</button></form><p class="subtle">ค้นหาได้ทั้งเลขเต็มและบางส่วน</p><div id="searchMessage" role="status" aria-live="polite"></div><div id="searchResults" class="result-grid"></div></div></section>
+
+<section id="attendance"><div class="container"><h2 class="section-title">รายชื่อบ้านที่ลงทะเบียน</h2><div class="controls"><label for="giftFilter">กรองการแลกของขวัญ <select id="giftFilter"><option value="all">ทั้งหมด</option><option value="เข้าร่วม">เข้าร่วม</option><option value="ไม่เข้าร่วม">ไม่เข้าร่วม</option><option value="ไม่ได้ระบุ">ไม่ได้ระบุ</option></select></label><span id="listCount" class="subtle"></span></div><div id="attendanceList" class="result-grid"></div><p class="center"><button id="showMore" class="btn" type="button" hidden>แสดงเพิ่มเติม</button></p></div></section>
+
+<section class="agenda-wrap" id="agenda">
+  <div class="container">
+    <h2 class="section-title">EVENT AGENDA / กำหนดการ</h2>
+    <div class="timeline">
+      <article>
+        <div class="agenda-icon" aria-hidden="true">🎅</div>
+        <div class="agenda-text"><time>16.00 น.</time><span>ลงทะเบียน (Registration)</span></div>
+      </article>
+      <article>
+        <div class="agenda-icon" aria-hidden="true">🎒</div>
+        <div class="agenda-text"><time>17.00 น.</time><span>กิจกรรม “โอ้ยมึนจัง ถุงอลเวง”</span></div>
+      </article>
+      <article>
+        <div class="agenda-icon" aria-hidden="true">🎁</div>
+        <div class="agenda-text"><time>17.30 น.</time><span>แลกของขวัญ</span></div>
+      </article>
+      <article>
+        <div class="agenda-icon" aria-hidden="true">🪑</div>
+        <div class="agenda-text"><time>18.30 น.</time><span>กิจกรรมเก้าอี้ดนตรี</span></div>
+      </article>
+      <article>
+        <div class="agenda-icon" aria-hidden="true">🎡</div>
+        <div class="agenda-text"><time>19.00 น.</time><span>ประกวดการแต่งกาย + Lucky Draw</span></div>
+      </article>
+      <article>
+        <div class="agenda-icon" aria-hidden="true">🎤</div>
+        <div class="agenda-text"><time>19.30 น.</time><span>ร้องเพลงตามอัธยาศัย</span></div>
+      </article>
     </div>
-  </header>
 
-  <main>
-    <!-- ====================== B. REGISTRATION ====================== -->
-    <section id="register">
-      <div class="container">
-        <h2 class="section-title">ลงทะเบียนเข้าร่วมงาน</h2>
-        <p class="intro">หากใครยังไม่ได้ลงทะเบียนในไลน์ สามารถลงได้ที่ form ด้านล่าง ภายในวันที่ 5 ธันวาคม 2569</p>
-
-        <form id="regForm" class="card" novalidate>
-
-          <!-- 1. บ้านเลขที่ -->
-          <div class="field">
-            <label for="houseNumber">บ้านเลขที่ <span class="req">*</span></label>
-            <input type="text" id="houseNumber" name="houseNumber" required placeholder="เช่น 456/123" />
-          </div>
-
-          <!-- 2. จำนวนผู้เข้าร่วม -->
-          <fieldset>
-            <legend class="label">จำนวนผู้เข้าร่วม <span class="req">*</span></legend>
-            <div class="row">
-              <div>
-                <label class="sub" for="adults">ผู้ใหญ่ (คน)</label>
-                <input type="number" id="adults" name="adults" min="0" step="1" value="1" inputmode="numeric" required />
-              </div>
-              <div>
-                <label class="sub" for="children">เด็ก (คน)</label>
-                <input type="number" id="children" name="children" min="0" step="1" value="0" inputmode="numeric" required />
-              </div>
-            </div>
-            <div class="hint" id="attendeeHint">รวมผู้เข้าร่วมอย่างน้อย 1 คน</div>
-          </fieldset>
-
-          <!-- 3. กิจกรรมแลกของขวัญ -->
-          <fieldset>
-            <legend class="label">กิจกรรมแลกของขวัญ <span class="req">*</span></legend>
-            <div class="toggle-group">
-              <label class="toggle">
-                <input type="radio" name="giftExchange" value="เข้าร่วม" required />
-                <span>🎁 เข้าร่วม</span>
-              </label>
-              <label class="toggle">
-                <input type="radio" name="giftExchange" value="ไม่เข้าร่วม" required />
-                <span>ไม่เข้าร่วม</span>
-              </label>
-            </div>
-
-            <!-- Conditional field -->
-            <div id="giftCountWrap">
-              <label for="giftCount" style="font-weight:500;display:block;margin-bottom:6px;">
-                จำนวนของขวัญที่นำมาแลก (ชิ้น) <span class="req">*</span>
-              </label>
-              <input type="number" id="giftCount" name="giftCount" min="1" step="1" value="0" inputmode="numeric" disabled />
-            </div>
-          </fieldset>
-
-          <!-- 4. หมายเหตุ -->
-          <div class="field">
-            <label for="notes">สิ่งที่นำมาร่วมงาน / หมายเหตุ</label>
-            <textarea id="notes" name="notes" placeholder="เช่น โต๊ะ เก้าอี้ พัดลม อื่นๆ (ไม่บังคับ)"></textarea>
-          </div>
-
-          <button type="submit" class="btn" id="submitBtn">ส่งข้อมูลลงทะเบียน</button>
-
-          <div class="form-status" id="formStatus" role="status" aria-live="polite"></div>
-        </form>
-      </div>
-    </section>
-
-    <!-- ====================== C. LIVE STATUS ====================== -->
-    <section class="status-section" id="status">
-      <div class="container">
-        <h2 class="section-title">อัปเดตยอดการสนับสนุน ทั้งเงินและสิ่งของ</h2>
-        <!-- แก้ไขวันที่อัปเดตล่าสุดตรงนี้ -->
-        <p class="updated">อัปเดตล่าสุด: 24 พฤศจิกายน 2569</p>
-
-        <div class="status-grid">
-
-          <!-- 1. เงินสนับสนุน -->
-          <article class="status-card">
-            <div class="pic">
-              <svg viewBox="0 0 100 100" role="img" aria-label="กระปุกออมสินหมู">
-                <!-- coin -->
-                <circle cx="50" cy="14" r="11" fill="#A6824A" stroke="#5D1E21" stroke-width="3" />
-                <text x="50" y="19" text-anchor="middle" font-size="14" font-weight="700" fill="#5D1E21" font-family="Prompt, sans-serif">฿</text>
-                <!-- legs -->
-                <rect x="28" y="72" width="12" height="16" rx="5" fill="#A6824A" stroke="#5D1E21" stroke-width="3" />
-                <rect x="60" y="72" width="12" height="16" rx="5" fill="#A6824A" stroke="#5D1E21" stroke-width="3" />
-                <!-- tail -->
-                <path d="M16 52 q-10 -4 -6 -12 q4 -6 8 0" fill="none" stroke="#5D1E21" stroke-width="3" stroke-linecap="round" />
-                <!-- body -->
-                <ellipse cx="50" cy="55" rx="34" ry="26" fill="#A6824A" stroke="#5D1E21" stroke-width="3" />
-                <!-- ear -->
-                <path d="M62 32 l8 -12 l8 16z" fill="#A6824A" stroke="#5D1E21" stroke-width="3" stroke-linejoin="round" />
-                <!-- coin slot -->
-                <rect x="38" y="33" width="20" height="4" rx="2" fill="#5D1E21" />
-                <!-- snout -->
-                <ellipse cx="82" cy="56" rx="9" ry="10" fill="#E6E2DA" stroke="#5D1E21" stroke-width="3" />
-                <circle cx="80" cy="56" r="1.8" fill="#5D1E21" />
-                <circle cx="85" cy="56" r="1.8" fill="#5D1E21" />
-                <!-- eye + cheek -->
-                <circle cx="68" cy="48" r="3.2" fill="#101111" />
-                <circle cx="62" cy="60" r="4" fill="#5D1E21" opacity=".35" />
-                <!-- smile -->
-                <path d="M70 66 q5 4 10 0" fill="none" stroke="#5D1E21" stroke-width="2.5" stroke-linecap="round" />
-              </svg>
-            </div>
-            <div>
-              <h3>เงินสนับสนุน</h3>
-              <!-- แก้ไขตัวเลขสถานะตรงนี้ -->
-              <p class="value">ยอดปัจจุบัน: 39,500 บาท</p>
-            </div>
-          </article>
-
-          <!-- 2. อาหารที่มาร่วม -->
-          <article class="status-card">
-            <div class="pic">
-              <svg viewBox="0 0 100 100" role="img" aria-label="โดมอาหาร">
-                <!-- steam -->
-                <path d="M36 22 q-5 -6 0 -11" fill="none" stroke="#A6824A" stroke-width="3" stroke-linecap="round" />
-                <path d="M50 20 q-5 -6 0 -11" fill="none" stroke="#A6824A" stroke-width="3" stroke-linecap="round" />
-                <path d="M64 22 q-5 -6 0 -11" fill="none" stroke="#A6824A" stroke-width="3" stroke-linecap="round" />
-                <!-- knob -->
-                <circle cx="50" cy="32" r="6" fill="#A6824A" stroke="#5D1E21" stroke-width="3" />
-                <!-- dome -->
-                <path d="M12 74 Q12 38 50 38 Q88 38 88 74 Z" fill="#E6E2DA" stroke="#5D1E21" stroke-width="3" stroke-linejoin="round" />
-                <path d="M24 66 Q26 50 42 46" fill="none" stroke="#A6824A" stroke-width="3.5" stroke-linecap="round" />
-                <!-- face -->
-                <circle cx="40" cy="60" r="2.8" fill="#101111" />
-                <circle cx="60" cy="60" r="2.8" fill="#101111" />
-                <path d="M44 66 q6 5 12 0" fill="none" stroke="#5D1E21" stroke-width="2.5" stroke-linecap="round" />
-                <!-- plate -->
-                <rect x="6" y="74" width="88" height="9" rx="4.5" fill="#A6824A" stroke="#5D1E21" stroke-width="3" />
-                <rect x="30" y="83" width="40" height="6" rx="3" fill="#5D1E21" />
-              </svg>
-            </div>
-            <div style="width: 100%;">
-              <h3>อาหารที่มาร่วม</h3>
-              <!-- แก้ไขตัวเลขสถานะตรงนี้ -->
-              <p class="value">ลงทะเบียนแล้ว: 6 รายการ</p>
-
-              <!-- รายการเมนูอาหาร (เพิ่ม/แก้ไขเมนูตรงนี้) -->
-              <ul style="
-                margin: 10px 0 0 0;
-                padding: 10px 14px 10px 26px;
-                background: rgba(166, 130, 74, 0.14);
-                border-left: 3px solid #A6824A;
-                border-radius: 6px;
-                text-align: left;
-                font-size: 0.9rem;
-                line-height: 1.65;
-                color: #101111;
-                list-style-type: disc;
-              ">
-                <li>มักกะโรนี ซอสมะเขือเทศกุ้ง + ขนมลืมกลืน</li>
-                <li>ข้าวนุ่มซูชิ</li>
-                <li>พุดดิ้งมะพร้าวอ่อน 80 ถ้วย</li>
-                <li>คอนเฟลกเคลือบคาราเมลช็อกโกแลต / ชาเขียว / น้ำผึ้ง 80 ถุง</li>
-                <li>ไอศกรีมกะทิวนิลา 1 ถัง</li>
-                <li>ขนมจีนน้ำยากะทิ (ขนมจีน 10 กิโล)</li>
-              </ul>
-            </div>
-          </article>
-
-          <!-- 3. โต๊ะ -->
-          <article class="status-card">
-            <div class="pic">
-              <svg viewBox="0 0 100 100" role="img" aria-label="โต๊ะ">
-                <!-- legs -->
-                <rect x="20" y="52" width="9" height="36" rx="3" fill="#A6824A" stroke="#5D1E21" stroke-width="3" />
-                <rect x="71" y="52" width="9" height="36" rx="3" fill="#A6824A" stroke="#5D1E21" stroke-width="3" />
-                <!-- tabletop -->
-                <rect x="8" y="36" width="84" height="20" rx="8" fill="#A6824A" stroke="#5D1E21" stroke-width="3" />
-                <path d="M16 42 h22" stroke="#E6E2DA" stroke-width="3" stroke-linecap="round" opacity=".8" />
-                <!-- face -->
-                <circle cx="40" cy="46" r="2.5" fill="#101111" />
-                <circle cx="60" cy="46" r="2.5" fill="#101111" />
-                <path d="M45 50 q5 4 10 0" fill="none" stroke="#5D1E21" stroke-width="2.3" stroke-linecap="round" />
-                <!-- cup on table -->
-                <path d="M44 16 h14 l-2 16 h-10z" fill="#E6E2DA" stroke="#5D1E21" stroke-width="3" stroke-linejoin="round" />
-                <path d="M58 20 q8 0 6 8 q-1 3 -6 3" fill="none" stroke="#5D1E21" stroke-width="3" stroke-linecap="round" />
-              </svg>
-            </div>
-            <div>
-              <h3>โต๊ะ</h3>
-              <!-- แก้ไขตัวเลขสถานะตรงนี้ -->
-              <p class="value">พร้อมใช้งาน: 4 </p>
-            </div>
-          </article>
-
-          <!-- 4. พัดลม -->
-          <article class="status-card">
-            <div class="pic">
-              <svg viewBox="0 0 100 100" role="img" aria-label="พัดลม">
-                <!-- stand -->
-                <rect x="45" y="68" width="10" height="18" fill="#A6824A" stroke="#5D1E21" stroke-width="3" />
-                <rect x="26" y="84" width="48" height="9" rx="4.5" fill="#5D1E21" />
-                <!-- guard -->
-                <circle cx="50" cy="40" r="32" fill="#E6E2DA" stroke="#5D1E21" stroke-width="3" />
-                <circle cx="50" cy="40" r="22" fill="none" stroke="#A6824A" stroke-width="1.8" />
-                <!-- blades -->
-                <g fill="#A6824A" stroke="#5D1E21" stroke-width="2.5" stroke-linejoin="round">
-                  <path d="M50 40 C40 28 42 14 50 13 C58 14 58 30 50 40z" />
-                  <path d="M50 40 C62 36 74 44 72 52 C68 58 56 52 50 40z" />
-                  <path d="M50 40 C44 52 30 56 27 49 C26 42 38 34 50 40z" />
-                </g>
-                <!-- hub + face -->
-                <circle cx="50" cy="40" r="7" fill="#5D1E21" />
-                <circle cx="47.5" cy="39" r="1.4" fill="#E6E2DA" />
-                <circle cx="52.5" cy="39" r="1.4" fill="#E6E2DA" />
-                <path d="M47.5 43 q2.5 2 5 0" fill="none" stroke="#E6E2DA" stroke-width="1.4" stroke-linecap="round" />
-              </svg>
-            </div>
-            <div>
-              <h3>พัดลม</h3>
-              <!-- แก้ไขตัวเลขสถานะตรงนี้ -->
-              <p class="value">พร้อมใช้งาน: 2 </p>
-            </div>
-          </article>
-
-          <!-- 5. เก้าอี้ -->
-          <article class="status-card">
-            <div class="pic">
-              <svg viewBox="0 0 100 100" role="img" aria-label="เก้าอี้">
-                <!-- back legs -->
-                <rect x="24" y="60" width="8" height="30" rx="3" fill="#A6824A" stroke="#5D1E21" stroke-width="3" />
-                <rect x="68" y="60" width="8" height="30" rx="3" fill="#A6824A" stroke="#5D1E21" stroke-width="3" />
-                <!-- backrest -->
-                <rect x="24" y="8" width="52" height="38" rx="10" fill="#A6824A" stroke="#5D1E21" stroke-width="3" />
-                <path d="M32 16 h14" stroke="#E6E2DA" stroke-width="3" stroke-linecap="round" opacity=".8" />
-                <!-- face -->
-                <circle cx="42" cy="28" r="2.6" fill="#101111" />
-                <circle cx="58" cy="28" r="2.6" fill="#101111" />
-                <path d="M45 35 q5 4 10 0" fill="none" stroke="#5D1E21" stroke-width="2.3" stroke-linecap="round" />
-                <!-- seat -->
-                <rect x="16" y="48" width="68" height="16" rx="8" fill="#5D1E21" stroke="#5D1E21" stroke-width="3" />
-                <rect x="20" y="50" width="60" height="5" rx="2.5" fill="#A6824A" opacity=".55" />
-              </svg>
-            </div>
-            <div>
-              <h3>เก้าอี้</h3>
-              <!-- แก้ไขตัวเลขสถานะตรงนี้ -->
-              <p class="value">พร้อมใช้งาน: 4 </p>
-            </div>
-          </article>
-
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <!-- ====================== FOOTER ====================== -->
-  <footer>
-    <div class="container">
-      <p class="gold">✦ สวัสดีปีใหม่ ✦</p>
-      <p>กิจกรรมปีใหม่ หมู่บ้านสีวลี ศรีนครินทร์-ร่มเกล้า</p>
-      <p><small>วันเสาร์ ที่ 12 ธันวาคม เวลา 16.00 - 21.00 น.</small></p>
+    <div class="highlights-strip" aria-label="ไฮไลต์ภายในงาน">
+      <div class="highlight-pill"><span>🚚</span>2 Food Trucks</div>
+      <div class="highlight-pill"><span>🍿</span>Popcorn Booth</div>
+      <div class="highlight-pill"><span>🍫</span>Fondue Chocolate</div>
+      <div class="highlight-pill"><span>🎯</span>Games &amp; Gifts</div>
     </div>
-  </footer>
 
-  <script>
-    /* ==========================================================
-       การตั้งค่า / CONFIGURATION
-       วาง URL ของ Google Apps Script Web App ลงในเครื่องหมายคำพูดด้านล่าง
-       ตัวอย่าง: "https://script.google.com/macros/s/XXXXXXXX/exec"
-       ========================================================== */
-    const SUBMIT_ENDPOINT = "https://script.google.com/macros/s/AKfycbx_9_N30nsLT5wc1ZnJ-yWYDe8tEYR0e6YNqImyTp_IealOu8kGwbNq7JyL0TZ4rM5stg/exec";
+    <p class="center"><button id="agendaImage" class="btn" type="button">ดูภาพกำหนดการต้นฉบับ</button></p>
+  </div>
+</section>
 
-    (function () {
-      const form = document.getElementById('regForm');
-      const submitBtn = document.getElementById('submitBtn');
-      const statusBox = document.getElementById('formStatus');
-      const adultsEl = document.getElementById('adults');
-      const childrenEl = document.getElementById('children');
-      const attendeeHint = document.getElementById('attendeeHint');
-      const giftWrap = document.getElementById('giftCountWrap');
-      const giftCountEl = document.getElementById('giftCount');
-      const giftRadios = form.querySelectorAll('input[name="giftExchange"]');
+<section class="support" id="food"><div class="container"><h2 class="section-title">อาหารที่สมาชิกนำมาสนับสนุน 14 รายการ</h2><ul id="foodList" class="food-list"></ul></div></section>
 
-      /* ---------- helpers ---------- */
-      function showStatus(type, message, extraPre) {
-        statusBox.className = 'form-status show ' + type;
-        statusBox.textContent = message;
-        if (extraPre) {
-          const pre = document.createElement('pre');
-          pre.textContent = extraPre;
-          statusBox.appendChild(pre);
-        }
-      }
-      function clearStatus() {
-        statusBox.className = 'form-status';
-        statusBox.textContent = '';
-      }
-      function toInt(v) {
-        const n = parseInt(v, 10);
-        return Number.isFinite(n) ? n : 0;
-      }
+<section id="money"><div class="container"><h2 class="section-title">ยอดเงินสนับสนุน</h2><div class="card money"><svg viewBox="0 0 100 100" role="img" aria-label="กระปุกออมสินหมู"><circle cx="50" cy="14" r="11" fill="#E2BC7B" stroke="#831113" stroke-width="3"/><text x="50" y="19" text-anchor="middle" font-size="14" font-weight="700" fill="#831113">฿</text><rect x="28" y="72" width="12" height="16" rx="5" fill="#E2BC7B" stroke="#831113" stroke-width="3"/><rect x="60" y="72" width="12" height="16" rx="5" fill="#E2BC7B" stroke="#831113" stroke-width="3"/><ellipse cx="50" cy="55" rx="34" ry="26" fill="#E2BC7B" stroke="#831113" stroke-width="3"/><path d="M62 32 l8 -12 l8 16z" fill="#E2BC7B" stroke="#831113" stroke-width="3"/><rect x="38" y="33" width="20" height="4" rx="2" fill="#831113"/><ellipse cx="82" cy="56" rx="9" ry="10" fill="#F9FCFA" stroke="#831113" stroke-width="3"/><circle cx="68" cy="48" r="3" fill="#0B2616"/></svg><div><div style="color:var(--forest);font-weight:600">ยอดเงินสนับสนุน</div><strong>60,500 บาท</strong></div></div></div></section>
+</main>
 
-      /* ---------- conditional gift count ---------- */
-      function updateGiftField() {
-        const selected = form.querySelector('input[name="giftExchange"]:checked');
-        if (selected && selected.value === 'เข้าร่วม') {
-          giftWrap.classList.add('show');
-          giftCountEl.disabled = false;
-          giftCountEl.required = true;
-          if (toInt(giftCountEl.value) < 1) giftCountEl.value = 1;
-        } else {
-          giftWrap.classList.remove('show');
-          giftCountEl.required = false;
-          giftCountEl.disabled = true;
-          giftCountEl.value = 0;
-        }
-      }
-      giftRadios.forEach(r => r.addEventListener('change', updateGiftField));
+<footer><p class="gold">✦ สวัสดีปีใหม่ | MERRY CHRISTMAS &amp; HAPPY NEW YEAR ✦</p><p>Siwalee Christmas and New year Party 2027</p><p>งานคริสต์มาสและปีใหม่ หมู่บ้านสีวลี 2027</p><p>วันเสาร์ที่ 12 ธันวาคม 2569 เวลา 16.00–21.00 น.</p></footer>
 
-      /* ---------- attendee validation ---------- */
-      function attendeesValid() {
-        return toInt(adultsEl.value) + toInt(childrenEl.value) >= 1;
-      }
-      function updateAttendeeHint() {
-        const ok = attendeesValid();
-        attendeeHint.textContent = ok
-          ? 'รวมผู้เข้าร่วม ' + (toInt(adultsEl.value) + toInt(childrenEl.value)) + ' คน'
-          : 'กรุณาระบุผู้เข้าร่วมอย่างน้อย 1 คน';
-      }
-      adultsEl.addEventListener('input', updateAttendeeHint);
-      childrenEl.addEventListener('input', updateAttendeeHint);
+<div id="modal" class="modal" aria-hidden="true"><div class="dialog" role="dialog" aria-modal="true" aria-labelledby="modalTitle" tabindex="-1"><div class="dialog-head"><h2 id="modalTitle"></h2><button id="closeModal" class="close" type="button" aria-label="ปิด">×</button></div><div id="modalBody"></div></div></div>
 
-      /* ---------- reset ---------- */
-      function resetAll() {
-        form.reset();
-        adultsEl.value = 1;
-        childrenEl.value = 0;
-        updateGiftField();
-        updateAttendeeHint();
-      }
-
-      /* ---------- submit ---------- */
-      form.addEventListener('submit', async function (e) {
-        e.preventDefault();
-        clearStatus();
-
-        if (!form.checkValidity()) {
-          form.reportValidity();
-          showStatus('error', 'กรุณากรอกข้อมูลที่จำเป็นให้ครบถ้วน');
-          return;
-        }
-
-        if (!attendeesValid()) {
-          showStatus('error', 'กรุณาระบุจำนวนผู้เข้าร่วมอย่างน้อย 1 คน (ผู้ใหญ่ + เด็ก)');
-          adultsEl.focus();
-          return;
-        }
-
-        const giftExchange = form.querySelector('input[name="giftExchange"]:checked').value;
-        const payload = {
-          houseNumber: form.houseNumber.value.trim(),
-          adults: toInt(adultsEl.value),
-          children: toInt(childrenEl.value),
-          giftExchange: giftExchange,
-          giftCount: giftExchange === 'เข้าร่วม' ? Math.max(1, toInt(giftCountEl.value)) : 0,
-          notes: form.notes.value.trim()
-        };
-
-        submitBtn.disabled = true;
-
-        if (!SUBMIT_ENDPOINT) {
-          showStatus(
-            'info',
-            'โหมดทดสอบ: ยังไม่ได้ตั้งค่า SUBMIT_ENDPOINT จึงยังไม่ได้ส่งข้อมูลจริง — ข้อมูลที่จะถูกส่งมีดังนี้',
-            JSON.stringify(payload, null, 2)
-          );
-          submitBtn.disabled = false;
-          resetAll();
-          return;
-        }
-
-        showStatus('info', 'กำลังส่งข้อมูล...');
-
-        try {
-          await fetch(SUBMIT_ENDPOINT, {
-            method: 'POST',
-            mode: 'no-cors',
-            headers: { 'Content-Type': 'application/json' },
-            body: JSON.stringify(payload)
-          });
-          showStatus('success', 'ลงทะเบียนเรียบร้อยแล้ว ขอบคุณครับ/ค่ะ');
-          resetAll();
-        } catch (err) {
-          console.error(err);
-          showStatus('error', 'ขออภัย ส่งข้อมูลไม่สำเร็จ กรุณาตรวจสอบอินเทอร์เน็ตแล้วลองใหม่อีกครั้ง หรือแจ้งผ่านไลน์');
-        } finally {
-          submitBtn.disabled = false;
-        }
-      });
-
-      updateGiftField();
-      updateAttendeeHint();
-    })();
-  </script>
-</body>
-</html>
+<script>
+'use strict';
+// ใช้ไฟล์ snapshot ที่แนบใน GitHub เป็นค่าเริ่มต้น; หากต้องการข้อมูลสด ให้เปลี่ยนเป็น URL doGet ที่รองรับ CORS จริง
+const READ_ENDPOINT='./attendance.json';
+const START=Date.parse('2026-12-12T16:00:00+07:00'),END=Date.parse('2026-12-12T21:00:00+07:00');
+const $=id=>document.getElementById(id);let rows=[],lastFocus=null,shown=20,ready=false;
+function countdown(now=Date.now()){
+  const title=$('clockTitle'),clock=$('clock');
+  if(!Number.isFinite(now)||!Number.isFinite(START))return;
+  if(now>=END){
+    title.textContent='🎄 ขอบคุณที่ร่วมงาน Siwalee Christmas and New year Party 2027';
+    clock.hidden=true;
+    return;
+  }
+  if(now>=START){
+    title.textContent='🎉 งานเริ่มแล้ว! สุขสันต์วันคริสต์มาสและปีใหม่';
+    clock.hidden=true;
+    return;
+  }
+  title.textContent='🎄 นับถอยหลังสู่งาน Siwalee Christmas and New year Party 2027';
+  clock.hidden=false;
+  const bkkNow=new Date(now+7*3600*1000);
+  const todayUtc=Date.UTC(bkkNow.getUTCFullYear(),bkkNow.getUTCMonth(),bkkNow.getUTCDate());
+  const eventUtc=Date.UTC(2026,11,12);
+  const days=Math.max(0,Math.round((eventUtc-todayUtc)/86400000));
+  $('days').textContent=days;
+}
+countdown();const clockTimer=setInterval(()=>countdown(),60000);document.addEventListener('visibilitychange',()=>{if(!document.hidden)countdown()});
+const foods=['ทาโกะยากิ','ผลไม้','ขนม น้ำผลไม้','มักกะโรนี ซอสมะเขือเทศกุ้ง','ขนมลืมกลืน','เค้กโรลคละรส 40 ชิ้น','ขนมกล้วย ขนมฟักทอง ขนมมันม่วง รวม 200 ชิ้น','พุดดิ้งมะพร้าวอ่อน 80 ถ้วย','พิซซ่าญี่ปุ่น','โตเกียวเนยกรอบ','เค้กเรดเวลเวต และสตรอว์เบอร์รี่โซดา','ขนมจีนน้ำยากะทิ (ขนมจีน 10 กิโลกรัม)','ซอย 7/4: คอนเฟลกเคลือบคาราเมลช็อกโกแลต / ชาเขียว / น้ำผึ้ง 80 ถุง','สมาชิกเต้นเพื่อสุขภาพ: ไอศกรีมกะทิวานิลลา 1 ถัง'];
+function openModal(title,content){lastFocus=document.activeElement;$('modalTitle').textContent=title;const body=$('modalBody');body.replaceChildren();if(typeof content==='string'){const p=document.createElement('p');p.textContent=content;body.append(p)}else body.append(content);$('modal').classList.add('open');$('modal').setAttribute('aria-hidden','false');document.body.style.overflow='hidden';$('closeModal').focus()}
+function closeModal(){$('modal').classList.remove('open');$('modal').setAttribute('aria-hidden','true');document.body.style.overflow='';if(lastFocus?.isConnected)lastFocus.focus()}
+$('closeModal').addEventListener('click',closeModal);$('modal').addEventListener('mousedown',e=>{if(e.target===$('modal'))closeModal()});document.addEventListener('keydown',e=>{if(!$('modal').classList.contains('open'))return;if(e.key==='Escape'){closeModal();return}if(e.key==='Tab'){const focusable=[...$('modal').querySelectorAll('button,[href],input,[tabindex]:not([tabindex="-1"])')].filter(el=>!el.disabled);if(!focusable.length)return;const first=focusable[0],last=focusable[focusable.length-1];if(e.shiftKey&&document.activeElement===first){e.preventDefault();last.focus()}else if(!e.shiftKey&&document.activeElement===last){e.preventDefault();first.focus()}}});
+$('agendaImage').addEventListener('click',()=>{const img=document.createElement('img');img.src='./Siwalee_Agenda.jpg';img.alt='ภาพกำหนดการ Siwalee Christmas and New year Party 2027';img.onerror=()=>{img.replaceWith(document.createTextNode('ไม่พบไฟล์ Siwalee_Agenda.jpg กรุณาอัปโหลดไฟล์ภาพไว้ข้าง index.html'))};openModal('ภาพกำหนดการต้นฉบับ',img)});
+foods.forEach((food,i)=>{const li=document.createElement('li'),b=document.createElement('button');b.type='button';b.textContent=(i+1)+'. '+food;b.addEventListener('click',()=>openModal('รายการอาหารสนับสนุน '+(i+1),food));li.append(b);$('foodList').append(li)});
+function positiveInt(v){if(v===null||v===undefined||v==='')return null;const n=Number(v);return Number.isSafeInteger(n)&&n>=0&&n<=10000?n:null}
+function clean(r){if(!r||typeof r.houseNumber!=='string')return null;const house=r.houseNumber.trim();if(!/^456\/\d+$/.test(house))return null;const adults=positiveInt(r.adults),children=positiveInt(r.children);const unknown=adults===null&&children===null;if(!unknown&&(adults===null||children===null||adults+children<1))return null;const gift=['เข้าร่วม','ไม่เข้าร่วม','ไม่ได้ระบุ'].includes(r.giftExchange)?r.giftExchange:'ไม่ได้ระบุ';const count=positiveInt(r.giftCount);return{houseNumber:house,adults,children,giftExchange:gift,giftCount:gift==='เข้าร่วม'?count:null,notes:typeof r.notes==='string'?r.notes:'',support:typeof r.support==='string'?r.support:'',updatedAt:r.updatedAt||null}}
+function makeCard(r){const el=document.createElement('article');el.className='card house-card';const h=document.createElement('h3');h.textContent='บ้านเลขที่ '+r.houseNumber;const p=document.createElement('p');p.textContent=r.adults===null?'ไม่ระบุจำนวน ผู้เข้าร่วม':`ผู้ใหญ่ ${r.adults} | เด็ก ${r.children} | รวม ${r.adults+r.children} คน`;const gift=document.createElement('p');gift.textContent='แลกของขวัญ: '+r.giftExchange+(r.giftCount!==null?' ('+r.giftCount+' ชิ้น)':'');const b=document.createElement('button');b.className='btn small';b.type='button';b.textContent='ดูรายละเอียด';b.addEventListener('click',()=>showHouse(r));h.addEventListener('click',()=>showHouse(r));h.style.cursor='pointer';el.append(h,p,gift,b);return el}
+function showHouse(r){const dl=document.createElement('dl');dl.className='detail-list';const fields=[['บ้านเลขที่',r.houseNumber],['ผู้ใหญ่',r.adults===null?'ไม่ระบุจำนวน ผู้เข้าร่วม':r.adults+' คน'],['เด็ก',r.children===null?'ไม่ระบุจำนวน ผู้เข้าร่วม':r.children+' คน'],['รวม',r.adults===null?'ไม่ระบุจำนวน ผู้เข้าร่วม':r.adults+r.children+' คน'],['แลกของขวัญ',r.giftExchange],['จำนวนของขวัญ',r.giftCount===null?'ไม่ได้ระบุ':r.giftCount+' ชิ้น']];if(r.notes)fields.push(['หมายเหตุ',r.notes]);if(r.support)fields.push(['สิ่งสนับสนุน',r.support]);for(const [k,v]of fields){const dt=document.createElement('dt'),dd=document.createElement('dd');dt.textContent=k;dd.textContent=v;dl.append(dt,dd)}openModal('รายละเอียดบ้าน '+r.houseNumber,dl)}
+function renderList(){const filter=$('giftFilter').value;const list=filter==='all'?rows:rows.filter(r=>r.giftExchange===filter);$('listCount').textContent='แสดง '+Math.min(shown,list.length)+' จาก '+list.length+' บ้าน';$('attendanceList').replaceChildren(...list.slice(0,shown).map(makeCard));$('showMore').hidden=shown>=list.length;if(!list.length&&ready)$('attendanceList').textContent='ไม่พบรายการตามตัวกรอง'}
+$('giftFilter').addEventListener('change',()=>{shown=20;renderList()});$('showMore').addEventListener('click',()=>{shown+=20;renderList()});
+$('searchForm').addEventListener('submit',e=>{e.preventDefault();const q=$('query').value.trim().replace(/\s+/g,'');$('searchResults').replaceChildren();if(!ready){$('searchMessage').textContent='ยังไม่ได้เชื่อมต่อข้อมูลผู้ลงทะเบียน';return}if(!q){$('searchMessage').textContent='กรุณาระบุบ้านเลขที่';return}const matches=rows.filter(r=>r.houseNumber.includes(q));$('searchMessage').textContent=matches.length?'พบ '+matches.length+' บ้าน กรุณาเลือกดูรายละเอียด':'ไม่พบบ้านเลขที่ที่ค้นหา กรุณาตรวจสอบอีกครั้ง';$('searchResults').replaceChildren(...matches.map(makeCard))});
+async function load(){if(!READ_ENDPOINT){$('loadStatus').textContent='ยังไม่ได้เชื่อมต่อข้อมูลผู้ลงทะเบียน';return}try{const res=await fetch(READ_ENDPOINT,{cache:'no-store'});if(!res.ok)throw Error('HTTP '+res.status);const data=await res.json();if(!data||!Array.isArray(data.households))throw Error('รูปแบบข้อมูลไม่ถูกต้อง');const map=new Map();for(const raw of data.households){const r=clean(raw);if(!r)continue;const prev=map.get(r.houseNumber);const t=Date.parse(r.updatedAt||'');const pt=Date.parse(prev?.updatedAt||'');if(!prev||(Number.isFinite(t)&&(!Number.isFinite(pt)||t>=pt)))map.set(r.houseNumber,r)}rows=[...map.values()].sort((a,b)=>Number(a.houseNumber.split('/')[1])-Number(b.houseNumber.split('/')[1]));if(!rows.length){$('loadStatus').textContent='ยังไม่มีข้อมูลผู้ลงทะเบียนที่สมบูรณ์';return}ready=true;const adults=rows.reduce((s,r)=>s+(r.adults||0),0),children=rows.reduce((s,r)=>s+(r.children||0),0);const central=positiveInt(data.communityAttendees)||0;$('houses').textContent=rows.length.toLocaleString('th-TH');$('people').textContent=(adults+children+central).toLocaleString('th-TH');$('adultChild').textContent=adults+' / '+children;$('giftHouses').textContent=rows.filter(r=>r.giftExchange==='เข้าร่วม').length;$('gifts').textContent=rows.reduce((s,r)=>s+(r.giftCount||0),0);$('summaryGrid').hidden=false;$('loadStatus').hidden=true;const stamp=data.updatedAt?new Date(data.updatedAt):null;const date=stamp&&!Number.isNaN(stamp.getTime())?stamp.toLocaleString('th-TH',{timeZone:'Asia/Bangkok',dateStyle:'medium',timeStyle:'short'}):'ไม่ระบุเวลาอัปเดต';$('dataMeta').textContent='แหล่งข้อมูล: '+(data.source||'ข้อมูลผู้ลงทะเบียน')+' | อัปเดตล่าสุด: '+date+(central?' | คนส่วนกลาง '+central+' คน (รวมในยอดทั้งหมด ไม่รวมเป็นบ้าน)':'');$('dataMeta').textContent+=' | บ้านที่ยังไม่ระบุจำนวนผู้เข้าร่วม '+rows.filter(r=>r.adults===null).length+' บ้าน (ไม่นำมาบวกยอดคน)';renderList()}catch(err){console.error(err);$('loadStatus').textContent='ไม่สามารถโหลดข้อมูลผู้ลงทะเบียนได้ กรุณาลองใหม่อีกครั้ง (ตรวจสอบ READ_ENDPOINT และการอนุญาต CORS)'}}
+load();
+</script></body></html>
