@@ -298,6 +298,13 @@
     },
     {
       "houseNumber": "456/118",
+      "adults": 3,
+      "children": 0,
+      "giftExchange": "ไม่ได้ระบุ",
+      "giftCount": 0
+    },
+    {
+      "houseNumber": "456/118",
       "adults": null,
       "children": null,
       "giftExchange": "ไม่ได้ระบุ",
