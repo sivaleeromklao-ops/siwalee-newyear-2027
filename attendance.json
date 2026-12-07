@@ -35,7 +35,7 @@
       "adults": 5,
       "children": 1,
       "giftExchange": "เข้าร่วม",
-      "giftCount": 2
+      "giftCount": 1
     },
     {
       "houseNumber": "456/34",
@@ -522,7 +522,7 @@
     },
     {
       "houseNumber": "456/235",
-      "adults": 2,
+      "adults": 3,
       "children": 3,
       "giftExchange": "เข้าร่วม",
       "giftCount": 2
