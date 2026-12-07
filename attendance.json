@@ -69,7 +69,7 @@
       "houseNumber": "456/48",
       "adults": 2,
       "children": 0,
-      "giftExchange": "ไม่ได้ระบุ",
+      "giftExchange": "ไม่เข้าร่วม",
       "giftCount": 0
     },
     {
@@ -202,7 +202,7 @@
       "houseNumber": "456/82",
       "adults": 2,
       "children": 0,
-      "giftExchange": "ไม่ได้ระบุ",
+      "giftExchange": "ไม่เข้าร่วม",
       "giftCount": 0
     },
     {
@@ -251,7 +251,7 @@
       "houseNumber": "456/97",
       "adults": 2,
       "children": 0,
-      "giftExchange": "ไม่ได้ระบุ",
+      "giftExchange": "ไม่เข้าร่วม",
       "giftCount": 0
     },
     {
@@ -272,7 +272,7 @@
       "houseNumber": "456/107",
       "adults": 3,
       "children": 0,
-      "giftExchange": "ไม่ได้ระบุ",
+      "giftExchange": "ไม่เข้าร่วม",
       "giftCount": 0
     },
     {
@@ -293,21 +293,21 @@
       "houseNumber": "456/116",
       "adults": 2,
       "children": 1,
-      "giftExchange": "ไม่ได้ระบุ",
+      "giftExchange": "ไม่เข้าร่วม",
       "giftCount": 0
     },
     {
       "houseNumber": "456/118",
       "adults": 3,
       "children": 0,
-      "giftExchange": "ไม่ได้ระบุ",
+      "giftExchange": "ไม่เข้าร่วม",
       "giftCount": 0
     },
     {
       "houseNumber": "456/118",
       "adults": null,
       "children": null,
-      "giftExchange": "ไม่ได้ระบุ",
+      "giftExchange": "ไม่เข้าร่วม",
       "giftCount": null
     },
     {
@@ -531,7 +531,7 @@
       "houseNumber": "456/239",
       "adults": 2,
       "children": 0,
-      "giftExchange": "ไม่ได้ระบุ",
+      "giftExchange": "ไม่เข้าร่วม",
       "giftCount": 0
     },
     {
@@ -545,7 +545,7 @@
       "houseNumber": "456/245",
       "adults": null,
       "children": null,
-      "giftExchange": "ไม่ได้ระบุ",
+      "giftExchange": "ไม่พบข้อมูลลงทะเบียน",
       "giftCount": null
     },
     {
