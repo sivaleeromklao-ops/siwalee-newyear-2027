@@ -191,6 +191,13 @@
       "giftExchange": "เข้าร่วม",
       "giftCount": 1
     },
+     {
+      "houseNumber": "456/77",
+      "adults": 2,
+      "children": 2,
+      "giftExchange": "เข้าร่วม",
+      "giftCount": 1
+    },
     {
       "houseNumber": "456/78",
       "adults": 2,
@@ -199,6 +206,13 @@
       "giftCount": 1
     },
     {
+      "houseNumber": "456/80",
+      "adults": 2,
+      "children": 1,
+      "giftExchange": "ไม่เข้าร่วม",
+      "giftCount": 0
+    },
+       {
       "houseNumber": "456/82",
       "adults": 2,
       "children": 0,
@@ -535,11 +549,25 @@
       "giftCount": 0
     },
     {
+      "houseNumber": "456/240",
+      "adults": 1,
+      "children": 1,
+      "giftExchange": "เข้าร่วม",
+      "giftCount": 1
+    },
+    {
       "houseNumber": "456/241",
       "adults": 4,
       "children": 1,
       "giftExchange": "เข้าร่วม",
       "giftCount": 2
+    },
+    {
+      "houseNumber": "456/243",
+      "adults": 2,
+      "children": 3,
+      "giftExchange": "ไม่เข้าร่วม",
+      "giftCount": 0
     },
     {
       "houseNumber": "456/245",
