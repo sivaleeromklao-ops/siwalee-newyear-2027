@@ -528,6 +528,13 @@
       "giftCount": 1
     },
     {
+      "houseNumber": "456/176",
+      "adults": 2,
+      "children": 1,
+      "giftExchange": "ไม่เข้าร่วม",
+      "giftCount": 0
+    },
+     {
       "houseNumber": "456/234",
       "adults": 2,
       "children": 0,
